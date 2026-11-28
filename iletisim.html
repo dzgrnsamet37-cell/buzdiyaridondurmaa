@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buz Diyarı Dondurma | İletişim ve Sipariş</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-alani">
+      <img src="resimler/logo.svg" alt="Buz Diyarı Dondurma Logosu" width="80" height="80">
+      <span class="isletme-adi">Buz Diyarı Dondurma</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="urunler.html">Ürünler</a></li>
+        <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Dondurma Sipariş Formu</h1>
+      <p>Aşağıdaki formu doldurarak taze dondurma siparişinizi kolayca oluşturabilirsiniz. Siparişiniz özel termal paketlerle adresinize ulaştırılır.</p>
+
+      <div class="form-kapsayici">
+        <form method="post">
+          <div class="form-grup">
+            <label for="adsoyad">Adınız Soyadınız *</label>
+            <input type="text" id="adsoyad" name="adsoyad" placeholder="Örn: Ahmet Yılmaz" required>
+          </div>
+
+          <div class="form-grup">
+            <label for="eposta">E-posta Adresiniz *</label>
+            <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+          </div>
+
+          <div class="form-grup">
+            <label for="telefon">Telefon Numaranız *</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX" required>
+          </div>
+
+          <div class="form-grup">
+            <label for="cesit">Dondurma Çeşidi Seçiniz *</label>
+            <select id="cesit" name="cesit" required>
+              <option value="">-- Çeşit Seçin --</option>
+              <option value="cilekli">Bahçe Çilekli</option>
+              <option value="cikolatali">Belçika Çikolatalı</option>
+              <option value="fistikli">Antep Fıstıklı</option>
+              <option value="vanilyali">Madagaskar Vanilyalı</option>
+              <option value="karamelli">Tuzlu Karamelli</option>
+              <option value="limonlu">Limonlu Sorbe</option>
+            </select>
+          </div>
+
+          <div class="form-grup">
+            <label for="adet">Adet / Porsiyon Sayısı *</label>
+            <input type="number" id="adet" name="adet" min="1" max="20" value="1" required>
+          </div>
+
+          <div class="form-grup">
+            <label>Sunum Tercihi *</label>
+            <div class="secenek-grubu">
+              <label for="sunum-kulah">
+                <input type="radio" id="sunum-kulah" name="sunum" value="kulah" required> Kornet Külah
+              </label>
+              <label for="sunum-kase">
+                <input type="radio" id="sunum-kase" name="sunum" value="kase"> Karton Kase
+              </label>
+              <label for="sunum-kutu">
+                <input type="radio" id="sunum-kutu" name="sunum" value="kutu"> Termal Paket Kutu
+              </label>
+            </div>
+          </div>
+
+          <div class="form-grup">
+            <label for="notlar">Sipariş ve Adres Notunuz *</label>
+            <textarea id="notlar" name="notlar" rows="4" placeholder="Teslimat adresi veya ekstra sos/külah isteğinizi yazınız..." required></textarea>
+          </div>
+
+          <div class="form-grup">
+            <label for="onay">
+              <input type="checkbox" id="onay" name="onay" required> Sipariş bilgilerimin doğruluğunu onaylıyorum. *
+            </label>
+          </div>
+
+          <button type="submit" class="btn">Siparişi Gönder</button>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mağaza Konumumuz ve Teslimat Bilgileri</h2>
+      <h3>Şube Bilgileri</h3>
+      <ul class="ozellik-listesi">
+        <li>Merkez Şube: Bağdat Caddesi No: 142, Kadıköy / İstanbul</li>
+        <li>Ortalama Teslimat Süresi: 25 - 35 Dakika</li>
+        <li>Minimum Paket Sipariş Tutarı: 150 TL</li>
+      </ul>
+
+      <div class="harita-kapsayici">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=29.0550%2C40.9600%2C29.0850%2C40.9800&amp;layer=mapnik"
+          title="Buz Diyarı Dondurma Konum Haritası"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hazırlayan: Samet Düzgören</p>
+  </footer>
+</body>
+</html>
